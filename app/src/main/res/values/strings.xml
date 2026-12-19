@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电视文件服务</string>
+    <string name="notification_channel_service">文件服务运行状态</string>
+    <string name="notification_channel_install">APK 安装提醒</string>
+    <string name="status_running">服务运行中</string>
+    <string name="status_stopped">服务已停止</string>
+    <string name="btn_start_server">启动服务</string>
+    <string name="btn_stop_server">停止服务</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_switch_ip">切换地址</string>
+    <string name="btn_refresh">刷新列表</string>
+    <string name="btn_grant_install">点击开启「安装未知应用」权限</string>
+    <string name="perm_granted">安装权限已就绪</string>
+    <string name="empty_files">暂无文件\n请用手机扫码或电脑浏览器打开左侧网址上传 APK / 文件</string>
+    <string name="scan_hint">手机扫码或电脑浏览器访问以下地址上传文件</string>
+</resources>
